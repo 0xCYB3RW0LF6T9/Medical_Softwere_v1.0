@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane id="AnchorPane" prefHeight="710.0" prefWidth="925.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="medical_management_software_v1.pkg0.HomepageController">
+   <children>
+      <VBox alignment="CENTER" prefHeight="126.0" prefWidth="919.0" style="-fx-background-color: #ae81ee;">
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Cyb3rw0lf Medical PVT. LTD" wrappingWidth="811.736644744873">
+               <font>
+                  <Font name="Times New Roman" size="64.0" />
+               </font>
+            </Text>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Version 1.02">
+               <font>
+                  <Font name="Times New Roman" size="27.0" />
+               </font>
+            </Text>
+         </children>
+      </VBox>
+      <VBox layoutY="126.0" prefHeight="476.0" prefWidth="139.0">
+         <children>
+            <Button contentDisplay="CENTER" mnemonicParsing="false" onAction="#addDoctorOnAction" prefHeight="66.0" prefWidth="139.0" text="Add Doctor">
+               <font>
+                  <Font name="Times New Roman Bold" size="14.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="33.0" />
+               </VBox.margin>
+            </Button>
+            <Button contentDisplay="CENTER" mnemonicParsing="false" onAction="#viewAllDoctorOnAction" prefHeight="66.0" prefWidth="139.0" text="View All Doctor">
+               <font>
+                  <Font name="Times New Roman Bold" size="14.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="33.0" />
+               </VBox.margin>
+            </Button>
+            <Button contentDisplay="CENTER" mnemonicParsing="false" onAction="#adPatientOnAction" prefHeight="66.0" prefWidth="139.0" text="Add Patient">
+               <font>
+                  <Font name="Times New Roman Bold" size="14.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="33.0" />
+               </VBox.margin>
+            </Button>
+            <Button contentDisplay="CENTER" mnemonicParsing="false" onAction="#viewAllPatientOnAction" prefHeight="66.0" prefWidth="139.0" text="View All Patient">
+               <font>
+                  <Font name="Times New Roman Bold" size="14.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="33.0" />
+               </VBox.margin>
+            </Button>
+         </children>
+      </VBox>
+      <AnchorPane fx:id="mainContent" layoutX="144.0" layoutY="130.0" prefHeight="470.0" prefWidth="660.0" />
+   </children>
+</AnchorPane>

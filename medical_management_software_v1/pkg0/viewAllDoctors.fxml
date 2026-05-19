@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="613.0" prefWidth="803.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="medical_management_software_v1.pkg0.ViewAllDoctorsController">
+   <children>
+      <TableView fx:id="tableList" layoutX="32.0" layoutY="26.0" prefHeight="474.0" prefWidth="665.0">
+        <columns>
+          <TableColumn fx:id="nameCol" prefWidth="104.00000762939453" text="NAME" />
+          <TableColumn fx:id="idCol" prefWidth="82.4000244140625" text="ID" />
+            <TableColumn fx:id="typeCol" prefWidth="95.199951171875" text="TYPE" />
+            <TableColumn fx:id="startCol" prefWidth="96.800048828125" text="Start_Time" />
+            <TableColumn fx:id="endCol" prefWidth="108.80001831054688" text="End_Time" />
+            <TableColumn fx:id="contactCol" prefWidth="177.5999755859375" text="CONTACT" />
+        </columns>
+      </TableView>
+      <Button layoutX="165.0" layoutY="517.0" mnemonicParsing="false" onAction="#removeOnAction" prefHeight="51.0" prefWidth="112.0" text="Remove" />
+      <Button layoutX="346.0" layoutY="517.0" mnemonicParsing="false" onAction="#viewReportOnAction" prefHeight="51.0" prefWidth="112.0" text="View Report" />
+   </children>
+</AnchorPane>
